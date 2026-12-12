@@ -1,0 +1,32 @@
+[
+  {
+    "key": "red_bull",
+    "url": "https://www.redbull.com/energydrink/v1/resources/storyblok/images/f/287059/528x1348/53e078bcb9/gb_ed_250ml_energy-drink_country_rgb__cold_closed_front_com_full.png/m/352x0",
+    "page": "https://www.redbull.com/int-en/energydrink/products/red-bull-energy-drink",
+    "size": [
+      352,
+      899
+    ],
+    "sha256": "d0067c9e57e997c4253029b49e0043bf445fa7d88c72fb69e10034147412ba52"
+  },
+  {
+    "key": "monster",
+    "url": "https://web-assests.monsterenergy.com/mnst/f4e31ff4-5f94-4ad3-8167-6cac5040c565.png",
+    "page": "https://www.monsterenergy.com/nl-nl/energy-drinks/monster-energy/original-green/",
+    "size": [
+      250,
+      625
+    ],
+    "sha256": "0a4f63f91baefb537ce537ef9ba04c0307e66ecf1fc7a258fb7072eafab53397"
+  },
+  {
+    "key": "burn",
+    "url": "https://web-assests.monsterenergy.com/mnst/cc7b3146-024a-43b7-9fcb-f3d89e5ad6b5.png",
+    "page": "https://www.burn.com/en-us/products/original/",
+    "size": [
+      313,
+      768
+    ],
+    "sha256": "6523b346495d552a40384bf9a83789da53be34e90163542e1454b8e946dc41e0"
+  }
+]

@@ -1,0 +1,8 @@
+.gradle/
+.idea/
+.kotlin/
+**/build/
+__pycache__/
+local.properties
+evidence/latest-ui.xml
+evidence/capture-error.txt

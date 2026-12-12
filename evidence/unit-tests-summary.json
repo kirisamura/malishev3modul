@@ -1,0 +1,15 @@
+{
+  "name": "com.example.energytracker.DrinkUseCasesTest",
+  "tests": "4",
+  "failures": "0",
+  "errors": "0",
+  "skipped": "0",
+  "timestamp": "2026-12-12T08:45:59",
+  "time": "0.116",
+  "testcases": [
+    "getDrinksUseCase_returnsThreeDrinksFromJson",
+    "toggleTwice_restoresInitialState",
+    "newRepository_startsWithOriginalJson",
+    "toggleDrink_changesOnlySelectedStatus"
+  ]
+}

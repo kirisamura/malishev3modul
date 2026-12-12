@@ -1,0 +1,9 @@
+
+com.example.energytracker.ConfigurationTest:.
+com.example.energytracker.DrinkUiTest:...
+
+Time: 6.637
+
+OK (4 tests)
+
+

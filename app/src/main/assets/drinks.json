@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Red Bull Original",
+    "description": "Оригинальная версия Red Bull в сине-серебристой банке. В списке можно отметить, знаком ли этот напиток пользователю.",
+    "brand": "Red Bull",
+    "imageKey": "red_bull",
+    "isTried": false
+  },
+  {
+    "id": 2,
+    "title": "Monster Energy Original",
+    "description": "Оригинальная версия Monster Energy в чёрной банке с зелёным логотипом. Отметка хранит личный статус знакомства с напитком.",
+    "brand": "Monster Energy",
+    "imageKey": "monster",
+    "isTried": false
+  },
+  {
+    "id": 3,
+    "title": "Burn Original",
+    "description": "Оригинальная версия Burn с изображением пламени на банке. Статус можно переключить в списке или на экране подробностей.",
+    "brand": "Burn",
+    "imageKey": "burn",
+    "isTried": true
+  }
+]

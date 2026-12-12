@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="com.example.energytracker.DrinkUseCasesTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-12T08:45:59" time="0.116">
+  <properties />
+  <testcase name="getDrinksUseCase_returnsThreeDrinksFromJson" classname="com.example.energytracker.DrinkUseCasesTest" time="0.107" />
+  <testcase name="toggleTwice_restoresInitialState" classname="com.example.energytracker.DrinkUseCasesTest" time="0.002" />
+  <testcase name="newRepository_startsWithOriginalJson" classname="com.example.energytracker.DrinkUseCasesTest" time="0.003" />
+  <testcase name="toggleDrink_changesOnlySelectedStatus" classname="com.example.energytracker.DrinkUseCasesTest" time="0.003" />
+  <system-out />
+  <system-err />
+</testsuite>
